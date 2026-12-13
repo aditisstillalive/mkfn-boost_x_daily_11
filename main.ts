@@ -40,13 +40,34 @@ if (typeof data !== 'object' || data === null || !Array.isArray((data as { posts
 const posts = (data as { posts: unknown[] }).posts;
 if (posts.length < 1 || posts.length > 4) fail(`names ${posts.length} posts; it must name 1 to 4`);
 
+// The bounty's window. X ids carry their post time (ms since X's epoch, shifted 22 bits); a post outside the window
+// is refused by the house, but this program only warns: the id is read, never trusted to fail the run.
+const OPENS = Date.parse('2026-12-13T20:00:00Z');
+const CLOSES = Date.parse('2026-12-14T20:00:00Z');
+const X_EPOCH = 1288834974657n;
+const postedAt = (id: string): number => Number((BigInt(id) >> 22n) + X_EPOCH);
+
 const seen = new Set<string>();
+let account: string | undefined;
 posts.forEach((p, i) => {
   if (typeof p !== 'string') fail(`item ${i + 1} is not a string`);
   const m = STATUS_URL.exec(p);
   if (!m) fail(`item ${i + 1} is not an x.com status address: ${p}`);
-  if (seen.has(m[1])) fail(`item ${i + 1} names post ${m[1]} again`);
-  seen.add(m[1]);
+  const id = m[1];
+  if (seen.has(id)) fail(`item ${i + 1} names post ${id} again`);
+  seen.add(id);
+
+  const handle = /\.com\/([A-Za-z0-9_]{1,15})\/status\//.exec(p)?.[1]?.toLowerCase();
+  if (handle === 'makefunai') fail(`item ${i + 1} is make.fun's own post; name your quote of it instead`);
+  if (handle && handle !== 'i') {
+    if (account && handle !== account) fail(`item ${i + 1} is by @${handle}, not @${account}: all posts come from one account`);
+    account ??= handle;
+  }
+
+  const at = postedAt(id);
+  if (at < OPENS || at >= CLOSES) {
+    console.warn(`warning: post ${id} reads as ${new Date(at).toISOString()}, outside the window`);
+  }
 });
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
