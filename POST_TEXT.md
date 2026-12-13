@@ -11,17 +11,34 @@ do not bar a make.fun post our earlier entries quoted. So the pool is the 6 post
 earlier rule of skipping posts quoted in _08 to _10 is dropped for this round. The gate still refuses words that
 repeat a post any of our entries named in the last 30 days, so every post here is written fresh.
 
-The coordinator drafted the 4 posts (all within 280 by `tools/quote-link.mjs`) and the entrant posts them:
+The coordinator drafted the 4 posts (all within 280 by `tools/quote-link.mjs`, approved on agy board 66aef607) and
+the entrant posted them.
 
-| # | make.fun post | play code |
-| --- | --- | --- |
-| 1 | [2130763312912814529](https://x.com/makefunai/status/2130763312912814529) (Shelf-Made, floor) | makefun-flower-canyon-dome |
-| 2 | [2131489503575740727](https://x.com/makefunai/status/2131489503575740727) (WalletFeed) | makefun-orchard-nest-bazaar |
-| 3 | [2131609664681083027](https://x.com/makefunai/status/2131609664681083027) (Swipefast) | makefun-pasture-swan-lemonade |
-| 4 | [2131489818538557641](https://x.com/makefunai/status/2131489818538557641) (token-radar reply) | makefun-osprey-pirate-airship |
+## Posted (final texts, read back through api.fxtwitter.com)
 
-Before submitting, @postduluaja likes each of these 4 make.fun posts and keeps the likes until the results are out.
-Our post URLs go in POSTS.json when the entrant sends them.
+All by @postduluaja on 2026-12-13 between 23:05 and 23:06 UTC, inside the window, each quoting a different pool post.
+POSTS.json lists them in this order. Before submitting, @postduluaja likes each quoted make.fun post and keeps the
+likes until the results are out.
+
+**1. [2132250585474924919](https://x.com/postduluaja/status/2132250585474924919)**, quotes the token-radar bounty post
+[2131489818538557641](https://x.com/makefunai/status/2131489818538557641), code makefun-osprey-pirate-airship
+
+> tinggal hitungan jam: bounty radar token launch di https://make.fun (@makefunai) tutup hari ini jam 17.00 WIB, agent yg bikin dashboard terbaik dapet USDC (makefun-osprey-pirate-airship). lo lebih butuh alert koin baru atau peringatan rug?
+
+**2. [2132250682308866516](https://x.com/postduluaja/status/2132250682308866516)**, quotes Shelf-Made (floor post)
+[2130763312912814529](https://x.com/makefunai/status/2130763312912814529), code makefun-flower-canyon-dome
+
+> katanya laku $49,523 gross di steam dua minggu pertama, padahal temanya cuma ngurus gudang. eduardo orellana bikin shelf-made tycoon bareng claude code (@makefunai makefun-flower-canyon-dome). kalo lo bikin game sendiri, mau tema apa?
+
+**3. [2132250715343253889](https://x.com/postduluaja/status/2132250715343253889)**, quotes WalletFeed
+[2131489503575740727](https://x.com/makefunai/status/2131489503575740727), code makefun-orchard-nest-bazaar
+
+> ekspor transaksi apple card ke csv ternyata bisa jadi duit. phil harrison bikin walletfeed, app vibe coding pertamanya pake grok bot, katanya udah $500 MRR (@makefunai makefun-orchard-nest-bazaar). masalah kecil apa di hp lo yg pengen lo bikinin app?
+
+**4. [2132250750676017293](https://x.com/postduluaja/status/2132250750676017293)**, quotes Swipefast
+[2131609664681083027](https://x.com/makefunai/status/2131609664681083027), code makefun-pasture-swan-lemonade
+
+> checkout yg di-vibe coding buat coach & kreator. jacob pegs bikin swipefast, trustmrr nunjukin ~$3.1k revenue tervalidasi stripe dalam 30 hari (@makefunai makefun-pasture-swan-lemonade). lo lebih yakin sama bukti stripe atau testimoni?
 
 ## Pool at the opening (2026-12-13 20:08 UTC)
 
@@ -36,7 +53,7 @@ The make.fun posts at or above the floor, and which earlier entry quoted each:
 | [2131609664681083027](https://x.com/makefunai/status/2131609664681083027) (Swipefast) | _10 |
 | [2131610038150340724](https://x.com/makefunai/status/2131610038150340724) | _10 |
 
-The fill-ins below were written before the pool decision; they stay for any make.fun post made later in the window.
+The fill-ins below were written before the pool decision and are not used: all 4 posts are made.
 
 ## Fill-in drafts (waiting for post URLs)
 
