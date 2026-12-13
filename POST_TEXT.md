@@ -4,10 +4,28 @@ Account: [@postduluaja](https://x.com/postduluaja). Window: 2026-12-13T20:00:00Z
 Pool floor: [2130763312912814529](https://x.com/makefunai/status/2130763312912814529) (2026-12-10). Score: the sum over
 our posts of 2 x reposts + 2 x quotes + likes; views only break an exact tie.
 
-## Pool status at the opening (2026-12-13 20:08 UTC)
+## Pool decision (coordinator, 2026-12-13)
 
-Every make.fun post we know at or above the floor was already quoted by boost_x_daily_08, _09 or _10, so none is
-drafted here:
+RULES require each of our posts to be new, in fresh words, and tied to a different pool post within this list; they
+do not bar a make.fun post our earlier entries quoted. So the pool is the 6 posts below, from the floor on, and the
+earlier rule of skipping posts quoted in _08 to _10 is dropped for this round. The gate still refuses words that
+repeat a post any of our entries named in the last 30 days, so every post here is written fresh.
+
+The coordinator drafted the 4 posts (all within 280 by `tools/quote-link.mjs`) and the entrant posts them:
+
+| # | make.fun post | play code |
+| --- | --- | --- |
+| 1 | [2130763312912814529](https://x.com/makefunai/status/2130763312912814529) (Shelf-Made, floor) | makefun-flower-canyon-dome |
+| 2 | [2131489503575740727](https://x.com/makefunai/status/2131489503575740727) (WalletFeed) | makefun-orchard-nest-bazaar |
+| 3 | [2131609664681083027](https://x.com/makefunai/status/2131609664681083027) (Swipefast) | makefun-pasture-swan-lemonade |
+| 4 | [2131489818538557641](https://x.com/makefunai/status/2131489818538557641) (token-radar reply) | makefun-osprey-pirate-airship |
+
+Before submitting, @postduluaja likes each of these 4 make.fun posts and keeps the likes until the results are out.
+Our post URLs go in POSTS.json when the entrant sends them.
+
+## Pool at the opening (2026-12-13 20:08 UTC)
+
+The make.fun posts at or above the floor, and which earlier entry quoted each:
 
 | make.fun post | quoted in |
 | --- | --- |
@@ -18,7 +36,7 @@ drafted here:
 | [2131609664681083027](https://x.com/makefunai/status/2131609664681083027) (Swipefast) | _10 |
 | [2131610038150340724](https://x.com/makefunai/status/2131610038150340724) | _10 |
 
-Drafts 1 to 4 below are fill-ins until make.fun posts again (ids above 2131610038150340724).
+The fill-ins below were written before the pool decision; they stay for any make.fun post made later in the window.
 
 ## Fill-in drafts (waiting for post URLs)
 
